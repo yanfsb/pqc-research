@@ -1,0 +1,17 @@
+[package]
+name = "pqc-p2mr"
+description = "P2MR (BIP 360) output scripts, control blocks, Layout A/B sub-account builders, leaf blinding, and spend weight estimation"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+bitcoin.workspace = true
+pqc-kdf = { path = "../pqc-kdf" }
+pqc-mskd = { path = "../pqc-mskd" }
+pqc-schemes = { path = "../pqc-schemes" }
+thiserror.workspace = true

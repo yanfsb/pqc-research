@@ -1,0 +1,21 @@
+[package]
+name = "pqc-privacy-eval"
+description = "Ground-truth P2MR/SHRINCS privacy simulator, Yuval/Cindy PR #4 migration planner, Apache Parquet ETL exporter, and classical+PQ clustering heuristic evaluator"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+arrow-array.workspace = true
+arrow-schema.workspace = true
+hex.workspace = true
+parquet.workspace = true
+pqc-p2mr = { path = "../pqc-p2mr" }
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+thiserror.workspace = true

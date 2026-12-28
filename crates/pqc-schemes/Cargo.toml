@@ -1,0 +1,20 @@
+[package]
+name = "pqc-schemes"
+description = "Pluggable cryptographic scheme profiles (P-521 via RustCrypto and SHRINCS profile trait) for Bitcoin P2MR HD wallets"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+p521.workspace = true
+pqc-kdf = { path = "../pqc-kdf" }
+sha2.workspace = true
+thiserror.workspace = true
+zeroize.workspace = true
+
+[dev-dependencies]
+hex.workspace = true

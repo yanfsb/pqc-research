@@ -1,0 +1,20 @@
+[package]
+name = "pqc-kdf"
+description = "Pluggable domain-separated KDFs for multi-scheme Bitcoin HD key derivation (HKDF-SHA512 and KMACXOF256)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+hkdf.workspace = true
+hmac.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+tiny-keccak.workspace = true
+
+[dev-dependencies]
+hex.workspace = true

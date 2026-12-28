@@ -1,0 +1,21 @@
+[package]
+name = "pqc-bdk"
+description = "BDK bdk_chain Indexer integration for P2MR Layout A/B sub-accounts, OP_RETURN recovery discovery, and LocalChain reorg-safe 6-conf gating"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+bdk_chain = { git = "https://github.com/bitcoindevkit/bdk", rev = "bf6090853b0e90b3c002ddb6e31177e54eb57a28", default-features = false, features = ["std"] }
+bitcoin.workspace = true
+pqc-kdf = { path = "../pqc-kdf" }
+pqc-mskd = { path = "../pqc-mskd" }
+pqc-p2mr = { path = "../pqc-p2mr" }
+pqc-psbt = { path = "../pqc-psbt" }
+pqc-schemes = { path = "../pqc-schemes" }
+pqc-state = { path = "../pqc-state" }
+thiserror.workspace = true

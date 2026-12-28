@@ -1,0 +1,22 @@
+# Build artifacts
+/target/
+**/*.rs.bk
+
+# Cloned upstream forks & read-only reference repos (managed as independent git repos)
+/forks/
+/refs/
+
+# Local regtest / node data, generated benchmark outputs & local notes
+/data/
+/results/
+/agent/
+AGENT.md
+AGENTS.md
+*.env
+.env*
+
+# Editor & OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp

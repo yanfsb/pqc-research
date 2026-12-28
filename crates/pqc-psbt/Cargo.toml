@@ -1,0 +1,21 @@
+[package]
+name = "pqc-psbt"
+description = "Algorithm-agnostic PSBT fields (MIT-DCI PR #6) and decoupled P2MR updater/signer/finalizer roles"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+bitcoin.workspace = true
+p521.workspace = true
+pqc-kdf = { path = "../pqc-kdf" }
+pqc-mskd = { path = "../pqc-mskd" }
+pqc-p2mr = { path = "../pqc-p2mr" }
+pqc-schemes = { path = "../pqc-schemes" }
+pqc-state = { path = "../pqc-state" }
+sha2.workspace = true
+thiserror.workspace = true
